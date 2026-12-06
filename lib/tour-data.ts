@@ -242,6 +242,8 @@ export const locations: Location[] = [
     hotspots: [
       { position: { x: -0, y: -0.1, z: -3.2 }, label: "", target: 19, type: 'animated-arrow-down' },
       { position: { x: -2.5, y: 0.2, z: 0 }, label: "", target: 23, type: 'animated-arrow-down' },
+      { position: { x: -1, y: 0.2, z: 4 }, label: "", target: 28, type: 'animated-arrow-up' },
+      { position: { x: 0.5, y: 0, z: 4 }, label: "", target: 29, type: 'animated-arrow-down' },
     ],
   },
   {
@@ -249,8 +251,9 @@ export const locations: Location[] = [
     panoramaId: 25,
     panoramaRotation: [0, Math.PI * 0.02, 0],
     hotspots: [
-      { position: { x: 3, y: -0.3, z: 0.1 }, label: "", target: 19, type: 'animated-arrow-down' },
+      { position: { x: 3, y: -0.3, z: 0.1 }, label: "", target: 22, type: 'animated-arrow-down' },
       { position: { x: -3, y: 0.14, z: -0.3 }, label: "", target: 24, type: 'animated-arrow-right' },
+      { position: { x: 1.5, y: -0.1, z: 3 }, label: "", target: 28, type: 'animated-arrow-down' },
     ],
   },
   {
@@ -295,6 +298,8 @@ export const locations: Location[] = [
     hotspots: [
       { position: { x: -3, y: -0.05, z: 0.7 }, label: "", target: 27, type: 'animated-arrow-down' },
       { position: { x: 2.2, y: -0.1, z: 2.2 }, label: "", target: 29, type: 'animated-arrow-down' },
+      { position: { x: 0.5, y: -0.05, z: -3 }, label: "", target: 22, type: 'animated-arrow-down' },
+      { position: { x: -2, y: .1, z: -2 }, label: "", target: 23, type: 'animated-arrow-up' },
     ],
   },
   {
@@ -302,7 +307,8 @@ export const locations: Location[] = [
     panoramaId: 31,
     panoramaRotation: [0, Math.PI * 0.25, 0],
     hotspots: [
-      { position: { x: -2, y: -0.05, z: -3 }, label: "", target: 28, type: 'animated-arrow-down' },
+      { position: { x: -2.3, y: 0.05, z: -2 }, label: "", target: 28, type: 'animated-arrow-up' },
+      { position: { x: -2, y: -0.0, z: -3.5 }, label: "", target: 22, type: 'animated-arrow-down' },
       { position: { x: 3, y: -0.1, z: 0.7 }, label: "", target: 30, type: 'animated-arrow-down' },
     ],
   },
